@@ -126,7 +126,7 @@ cloudportfolio-terraform-aws/
 
 ## Project Preview
 
-![CloudPortfolio Deployment](docs/screenshots/portfolio-deployment.png)
+![CloudPortfolio Deployment](docs/screenshots/portfolio.png)
 
 ## Key Learning Outcomes
 
