@@ -92,8 +92,7 @@ cloudportfolio-terraform-aws/
 │   └── Website source files
 │
 ├── docs/
-│   └── screenshots/
-│       └── portfolio-deployment.png
+│     └── portfolio.png
 │
 ├── main.tf
 ├── provider.tf
@@ -126,7 +125,7 @@ cloudportfolio-terraform-aws/
 
 ## Project Preview
 
-![CloudPortfolio Deployment](docs/screenshots/portfolio.png)
+![CloudPortfolio Deployment](docs/portfolio.png)
 
 ## Key Learning Outcomes
 
